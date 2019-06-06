@@ -16,7 +16,7 @@ It also automatically loads all the base script, lib scripts and some stylesheet
   Arguments:
   * `string` **url** _url to the css stylesheet_
 * ### `function` reload
-  reload/load script that are automatically loaded.
-  calls `var` onload after completion.
+  reload/load script that are automatically loaded. This function will also check for a local config.json to load scripts and stylesheets defined in that json file.
+  calls `var` **onload** after completion.
 * ### `var` onload
   is called when script are done loading
